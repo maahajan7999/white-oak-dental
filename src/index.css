@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #F6F6F3;
+  --primary: #0E0F10;
+  --accent-sage: #A9CDBF;
+  --accent-sage-hover: #96BFAF;
+  --neutral-mist: #E3E5E3;
+  --neutral-graphite: #8B8C8A;
+  --neutral-ink-muted: #4D4F4D;
+  --border-hairline: rgba(14, 15, 16, 0.11);
+  --border-hairline-dark: rgba(246, 246, 243, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas);
+    color: var(--primary);
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--primary);
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-mono-label {
+  font-family: 'Geist Mono', 'Courier New', monospace;
+}
+
+.display-hero {
+  font-size: clamp(2.5rem, 6.2vw, 5.25rem);
+  font-weight: 300;
+  line-height: 0.94;
+  letter-spacing: -0.052em;
+  text-wrap: balance;
+}
+
+.display-section {
+  font-size: clamp(2rem, 4.2vw, 3.75rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.042em;
+  text-wrap: balance;
+}
+
+.display-subheading {
+  font-size: clamp(1.375rem, 2.2vw, 1.875rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.focus-sage:focus-visible {
+  outline: 2px solid var(--accent-sage);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(169, 205, 191, 0.28);
+}
+
+.shadow-micro {
+  box-shadow: rgba(14, 15, 16, 0.04) 0px 2px 6px -2px;
+}
+
+.shadow-outline-btn {
+  box-shadow: rgba(14, 15, 16, 0.14) 0px 10px 28px -16px;
+}

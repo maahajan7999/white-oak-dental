@@ -1,0 +1,6 @@
+{
+  "name": "White Oak Dental — Demo Website",
+  "description": "Demo website for White Oak Dental, a fictional dental clinic in Vijay Nagar, Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
